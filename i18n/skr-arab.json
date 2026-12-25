@@ -1,0 +1,16 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"ajaxshoweditors-desc": "ہکو صفحہ سودھیندے ورتن آلے ݙکھیندی ہے",
+	"ajax-se-title": "ہݨ سودھیندے:",
+	"ajax-se-pending": "تازہ تھیوݨ باقی ہے… (ایں ڈبے تے کلک کرو یا سودھݨ شروع کرو)",
+	"ajax-se-idling": "($1s پہلے)",
+	"ajax-se-pagedoesnotexist": "صفحہ موجود کائنی",
+	"apihelp-ajaxshoweditors-summary": "ݙتے صفحے کوں ہݨ سودھیندے ورتن آلیاں دی لسٹ گھنو",
+	"apihelp-ajaxshoweditors-param-pageid": "سودھیندے صفحے کیتے عددی شناخت",
+	"apihelp-ajaxshoweditors-param-username": "صفحہ سودھیندے موجود ورتن آلے دا ناں",
+	"apihelp-ajaxshoweditors-example-1": "اوہناں ورتن آلیاں دی لسٹ (HTML دے طور تے) گھنو جیڑھے ID #666 آلے صفحے کوں سودھیندے ہِن"
+}
